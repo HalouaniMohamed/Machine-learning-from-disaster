@@ -62,4 +62,4 @@ pytest
 
 Data: [Kaggle, Titanic - Machine Learning from Disaster](https://www.kaggle.com/c/titanic).
 
-Reworked in December 2026 with the help of Claude. The commits show it.
+Reworked in December 2026.
